@@ -1,6 +1,6 @@
 def divide_numbers(a, b):
     try:
-        return a/b
+        return print(a/b)
     except ZeroDivisionError:
         print('Can not divide by Zero!')
 
